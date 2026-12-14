@@ -4,3 +4,8 @@ dist/
 .env
 .DS_Store
 *.log
+playwright-report/
+playwright-report-diagnostics/
+test-results/
+test-results-diagnostics/
+report/screenshots/
